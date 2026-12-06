@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="XREFS0 — Multi-VM Manager">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05070c"/>
+      <stop offset="1" stop-color="#0a1120"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.55" stop-color="#a5b4fc"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#101a2e" stroke-width="1"/>
+    </pattern>
+    <filter id="blur2"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <filter id="blur7"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#grid)" opacity="0.55"/>
+  <ellipse cx="640" cy="188" rx="560" ry="160" fill="url(#glow)"/>
+
+  <g stroke="#22d3ee" stroke-width="2" fill="none" opacity="0.5">
+    <path d="M28 62 V28 H62"/>
+    <path d="M1252 62 V28 H1218"/>
+    <path d="M28 358 V392 H62"/>
+    <path d="M1252 358 V392 H1218"/>
+  </g>
+
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#33415e" font-size="11" letter-spacing="4">
+    <text x="64" y="56">SYS://XREFS0</text>
+    <text x="1216" y="56" text-anchor="end">MULTI-VM CONTROL SURFACE</text>
+  </g>
+
+  <text x="640" y="216" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace"
+        font-size="132" font-weight="800" letter-spacing="10" fill="url(#word)" opacity="0.45" filter="url(#blur7)">XREFS0</text>
+  <text x="647" y="212" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace"
+        font-size="132" font-weight="800" letter-spacing="10" fill="#00ffd0" opacity="0.20" filter="url(#blur2)">XREFS0</text>
+  <text x="633" y="220" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace"
+        font-size="132" font-weight="800" letter-spacing="10" fill="#ff2d55" opacity="0.18" filter="url(#blur2)">XREFS0</text>
+  <text x="640" y="216" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace"
+        font-size="132" font-weight="800" letter-spacing="10" fill="url(#word)">XREFS0</text>
+
+  <rect x="120" y="240" width="1040" height="1" fill="url(#line)"/>
+
+  <text x="640" y="284" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace"
+        font-size="22" font-weight="600" letter-spacing="14" fill="#9fb6d9">MULTI-VM MANAGER</text>
+  <text x="640" y="310" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace"
+        font-size="12" letter-spacing="5" fill="#506283">QEMU&#160;&#160;·&#160;&#160;KVM&#160;&#160;·&#160;&#160;TAP / NAT&#160;&#160;·&#160;&#160;CLOUD-INIT&#160;&#160;·&#160;&#160;EIGHT DISTROS</text>
+
+  <rect x="250" y="330" width="780" height="48" rx="8" fill="#060a12" stroke="#1a2942" stroke-width="1"/>
+  <text x="640" y="360" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" letter-spacing="0.5"><tspan fill="#34d399">$ </tspan><tspan fill="#e5edf8">./vm-manager.sh</tspan><tspan fill="#7dd3fc">&#160;&#160;--create&#160;</tspan><tspan fill="#c4b5fd">--distro ubuntu-24.04&#160;</tspan><tspan fill="#fda4af">--port 2222</tspan></text>
+
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#33415e" font-size="10" letter-spacing="3">
+    <text x="64" y="404">POWER BY XREFS0</text>
+    <text x="1216" y="404" text-anchor="end">BUILD 2026.12 // V1</text>
+  </g>
+</svg>
